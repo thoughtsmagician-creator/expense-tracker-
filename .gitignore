@@ -1,0 +1,25 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files (don't upload your personal expenses)
+data/*.json
+!data/.gitkeep
+
+# VS Code settings
+.vscode/
+*.code-workspace
+
+# Environment variables
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
